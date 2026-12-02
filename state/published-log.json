@@ -559,6 +559,14 @@
       "category": "cinematography",
       "date": "2026-11-28",
       "filename": "2026-11-28-mastering-dolly-zoom-vertigo-effect-guide.md"
+    },
+    {
+      "title": "Sound Design for Short Films: How to Create a Cinematic Audio Landscape on a Budget",
+      "slug": "sound-design-for-short-films",
+      "keyword": "sound design for short films",
+      "category": "post-production",
+      "date": "2026-12-02",
+      "filename": "2026-12-02-sound-design-for-short-films.md"
     }
   ],
   "usedKeywords": [
@@ -631,7 +639,8 @@
     "how to color grade footage",
     "how to expose for video correctly",
     "filmmaking app for beginners",
-    "dolly zoom explained"
+    "dolly zoom explained",
+    "sound design for short films"
   ],
-  "lastRun": "2026-11-28T18:00:24.695Z"
+  "lastRun": "2026-12-02T07:37:22.675Z"
 }
