@@ -567,6 +567,14 @@
       "category": "post-production",
       "date": "2026-12-02",
       "filename": "2026-12-02-sound-design-for-short-films.md"
+    },
+    {
+      "title": "Advanced Sound Design for Short Films: Utilizing 32-Bit Float Audio and Ambisonic Mics",
+      "slug": "advanced-sound-design-for-short-films-32-bit-float-ambisonic-audio",
+      "keyword": "sound design for short films",
+      "category": "post-production",
+      "date": "2026-12-04",
+      "filename": "2026-12-04-advanced-sound-design-for-short-films-32-bit-float-ambisonic-audio.md"
     }
   ],
   "usedKeywords": [
@@ -640,7 +648,8 @@
     "how to expose for video correctly",
     "filmmaking app for beginners",
     "dolly zoom explained",
+    "sound design for short films",
     "sound design for short films"
   ],
-  "lastRun": "2026-12-02T07:37:22.675Z"
+  "lastRun": "2026-12-04T18:48:32.874Z"
 }
