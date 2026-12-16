@@ -591,6 +591,14 @@
       "category": "camera-settings",
       "date": "2026-12-11",
       "filename": "2026-12-11-how-to-read-and-use-a-waveform-monitor-for-perfect-cinematic-exposure.md"
+    },
+    {
+      "title": "The Ultimate Frame Rate Guide for Filmmakers: Choosing Between 24fps, 60fps, and Beyond",
+      "slug": "frame-rate-guide-for-filmmakers",
+      "keyword": "frame rate guide for filmmakers",
+      "category": "camera-settings",
+      "date": "2026-12-16",
+      "filename": "2026-12-16-frame-rate-guide-for-filmmakers.md"
     }
   ],
   "usedKeywords": [
@@ -667,7 +675,8 @@
     "sound design for short films",
     "sound design for short films",
     "indie filmmaking tips",
-    "waveform monitor for filmmakers"
+    "waveform monitor for filmmakers",
+    "frame rate guide for filmmakers"
   ],
-  "lastRun": "2026-12-11T03:05:48.569Z"
+  "lastRun": "2026-12-16T19:49:14.575Z"
 }
